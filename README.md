@@ -211,4 +211,4 @@ NODE_ENV=development
 
 ---
 
-Built with ❤️ — Production-ready, modular, and extensible.
+
